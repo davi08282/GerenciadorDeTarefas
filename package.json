@@ -1,0 +1,21 @@
+{
+  "name": "gerenciadordetarefas",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev":"tsx --watch src/server.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/davi08282/GerenciadorDeTarefas.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/davi08282/GerenciadorDeTarefas/issues"
+  },
+  "homepage": "https://github.com/davi08282/GerenciadorDeTarefas#readme"
+}
